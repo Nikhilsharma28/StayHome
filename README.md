@@ -1,3 +1,4 @@
+![StayHome Hero Section](stayHome.png)
 # StayHome – Real Estate Website
 
 A modern and responsive real estate website built using HTML, CSS and JavaScript.
